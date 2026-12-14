@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cea-gwr-mapper"
+version = "2.0.0a1"
+description = "Preview and apply Swiss GWR building attributes to CEA 4 scenarios"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["geopandas>=1.0", "pandas>=2", "requests>=2.31"]
+
+[tool.setuptools]
+packages = ["cea_gwr_mapper"]
+
+[tool.setuptools.package-data]
+cea_gwr_mapper = ["scripts.yml", "plugin.config"]

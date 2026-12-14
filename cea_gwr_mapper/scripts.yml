@@ -1,0 +1,12 @@
+Swiss Building Data:
+  - name: gwr-mapper
+    label: GWR Mapper
+    short_description: Match Swiss register records to zone buildings
+    description: Preview proposed changes, or apply them to a new scenario. The source inputs are preserved.
+    interfaces: [cli, dashboard]
+    module: cea_gwr_mapper.mapper
+    parameters: ['general:scenario', gwr-mapper]
+    input-files:
+      - [get_zone_geometry]
+      - [get_database_archetypes_construction_type]
+      - [get_database_archetypes_use_type]
